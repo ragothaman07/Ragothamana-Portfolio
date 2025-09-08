@@ -1,0 +1,14 @@
+/* Ensure children are preserved in 3D space */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Hide the back face when flipped */
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Rotate the back side so it's hidden initially */
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}

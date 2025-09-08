@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+
+
+
+@font-face {
+  font-family: 'giamlass-font';
+  src: url('/fonts/giamlass-font/GiamlassRegular-8OAwn.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.giamlass-font {
+  font-family: 'giamlass-font', sans-serif;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.flex_center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+  .hero{
+    width: 60%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+
+  }
+  body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
